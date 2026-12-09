@@ -8,9 +8,9 @@
 | 3 | Cron                | ✅     |
 | 4 | PHP                | ✅     |
 | 5 | SQL                 | ✅     |
-| 6 |                  |       |
-| 7 |                  |       |
-| 8 |                  |       |
+| 6 | TypeScript                 | ✅     |
+| 7 | Java                 | ✅    |
+| 8 | Example Mapping                 | ✅    |
 | 9 |                  |       |
 | 10 |                  |       |
 | 11 |                  |       |
