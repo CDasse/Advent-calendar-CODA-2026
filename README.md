@@ -11,7 +11,7 @@
 | 6 | TypeScript                 | ✅     |
 | 7 | Java                 | ✅    |
 | 8 | Example Mapping                 | ✅    |
-| 9 |                  |       |
+| 9 | PHP                 | ✅    |
 | 10 |                  |       |
 | 11 |                  |       |
 | 12 |                  |       |
