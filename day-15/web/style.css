@@ -1,0 +1,276 @@
+/* =========================================
+   THÈME 1 : VERSION GRATUITE (WEB 1.0 BOF)
+   ========================================= */
+body.free-theme {
+    background-color: #c0c0c0;
+    color: #000000;
+    font-family: "Times New Roman", Times, serif;
+    margin: 20px;
+}
+
+body.free-theme .app-container {
+    max-width: 650px;
+    margin: 0 auto;
+    background: #e0e0e0;
+    border: 3px outset #ffffff;
+    padding: 15px;
+}
+
+body.free-theme .badge {
+    background: #808080;
+    color: #ffffff;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    padding: 3px 6px;
+    display: inline-block;
+}
+
+body.free-theme h1 {
+    font-size: 24px;
+    text-decoration: underline;
+    margin: 10px 0;
+}
+
+body.free-theme .tier-switcher {
+    background: #ffffcc;
+    border: 1px dashed #666;
+    padding: 10px;
+    margin: 15px 0;
+}
+
+body.free-theme #btn-mode-free {
+    background: transparent;
+    border: none;
+    color: #555;
+    font-size: 11px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+body.free-theme #btn-mode-premium {
+    background: #ffcc00;
+    border: 2px outset #fff;
+    font-weight: bold;
+    padding: 6px 10px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+body.free-theme .controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #d4d0c8;
+    padding: 10px;
+    border: 2px inset #fff;
+}
+
+body.free-theme button#compute {
+    background: #c0c0c0;
+    border: 2px outset #ffffff;
+    padding: 5px;
+    font-family: "Times New Roman", serif;
+    cursor: pointer;
+}
+
+body.free-theme .ad-box {
+    background: repeating-linear-gradient(45deg, #ffeb3b, #ffeb3b 10px, #ff9800 10px, #ff9800 20px);
+    color: #000;
+    border: 3px solid red;
+    padding: 12px;
+    margin: 15px 0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+body.free-theme pre {
+    background: #ffffff;
+    border: 2px inset #808080;
+    padding: 10px;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    white-space: pre-wrap;
+}
+
+/* Effet Stranger Things si attaque en version gratuite */
+body.upside-down-glitch {
+    background-color: #1a0000 !important;
+    color: #ff2a2a !important;
+    transform: rotate(180deg); /* Le monde à l'envers ! */
+    transition: transform 0.6s ease;
+}
+
+/* =========================================
+   THÈME 2 : ELFCLOUD+ PREMIUM (MODERNE)
+   ========================================= */
+body.premium-theme {
+    background: radial-gradient(circle at top right, #1e293b, #090d16);
+    color: #f8fafc;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+body.premium-theme .app-container {
+    width: 100%;
+    max-width: 720px;
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6), 0 0 30px rgba(16, 185, 129, 0.15);
+}
+
+body.premium-theme .badge {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+    color: #090d16;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    display: inline-block;
+}
+
+body.premium-theme h1 {
+    font-size: 28px;
+    margin: 12px 0 4px 0;
+    background: linear-gradient(to right, #ffffff, #34d399);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.premium-theme #subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+body.premium-theme .tier-switcher {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(15, 23, 42, 0.6);
+    padding: 8px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 24px;
+}
+
+body.premium-theme #btn-mode-free {
+    background: transparent;
+    border: none;
+    color: #64748b;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 8px 12px;
+}
+
+body.premium-theme #btn-mode-free:hover {
+    color: #94a3b8;
+}
+
+body.premium-theme #btn-mode-premium {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+    border: none;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+    cursor: pointer;
+}
+
+body.premium-theme .controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 15px;
+    align-items: end;
+    margin-bottom: 24px;
+}
+
+body.premium-theme .field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+body.premium-theme label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #94a3b8;
+}
+
+body.premium-theme select {
+    background: #0f172a;
+    color: white;
+    border: 1px solid #334155;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+}
+
+body.premium-theme button#compute {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #090d16;
+    font-weight: 700;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+body.premium-theme button#compute:hover {
+    transform: translateY(-2px);
+}
+
+/* Affichage Premium élégant (remplace le <pre> brut) */
+.premium-card {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.premium-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.metric-box {
+    background: rgba(30, 41, 59, 0.8);
+    padding: 12px 16px;
+    border-radius: 10px;
+    border-left: 3px solid #10b981;
+}
+
+.metric-box span {
+    display: block;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.metric-box strong {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.shield-status {
+    background: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-top: 12px;
+}

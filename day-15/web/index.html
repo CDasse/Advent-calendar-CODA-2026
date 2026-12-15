@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ElfCloud RoutePlanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="free-theme">
+
+<div class="app-container">
+    <header>
+        <div class="badge" id="tier-badge">ÉDITION GRATUITE (LIMITÉE)</div>
+        <h1>🎅 ElfCloud RoutePlanner</h1>
+        <p id="subtitle">Service logistique du Pôle Nord — Serveur surchargé (File d'attente active)</p>
+
+        <!-- Sélecteur de DA / Illusion de choix -->
+        <div class="tier-switcher">
+            <button id="btn-mode-free" class="active">Rester sur la version lente et risquée</button>
+            <button id="btn-mode-premium">✨ Activer ElfCloud+ (Zéro pub, Bouclier Anti-Upside Down)</button>
+        </div>
+    </header>
+
+    <!-- Bannière de pub intrusive (visible uniquement en gratuit) -->
+    <div id="ad-banner" class="ad-box" style="display: none;"></div>
+
+    <main>
+        <div class="controls">
+            <div class="field">
+                <label for="from">Départ :</label>
+                <select id="from"></select>
+            </div>
+            <div class="field">
+                <label for="to">Arrivée :</label>
+                <select id="to"></select>
+            </div>
+            <button id="compute">Calculer l'itinéraire</button>
+        </div>
+
+        <!-- Zone de résultat -->
+        <div id="result-area">
+            <pre id="output">Sélectionnez un trajet...</pre>
+        </div>
+    </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
