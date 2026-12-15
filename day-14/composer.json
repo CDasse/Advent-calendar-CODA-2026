@@ -1,0 +1,28 @@
+{
+  "name": "coda/authentication",
+  "require": {
+    "php": ">=8.1",
+    "pestphp/pest": "v4.1.3"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Authentication\\": "src/Authentication",
+      "Tests\\": "tests"
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/pest",
+    "bench": [
+      "Composer\\Config::disableProcessTimeout",
+      "vendor/bin/phpbench run benchmarks/ --bootstrap=vendor/autoload.php --report=default"
+    ]
+  },
+  "require-dev": {
+    "phpbench/phpbench": "^1.7"
+  }
+}
