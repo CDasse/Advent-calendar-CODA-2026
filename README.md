@@ -18,7 +18,7 @@
 | 13 | Dockerfile       | ✅       |
 | 14 | PHP              | ✅       |
 | 15 | Ethique          | ✅       |
-| 16 |                  |         |
+| 16 | TypeScript       | ✅         |
 | 17 |                  |         |
 | 18 |                  |         |
 | 19 |                  |         |
